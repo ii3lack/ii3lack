@@ -25,6 +25,7 @@
 - 字体已自托管（`@fontsource/fraunces` + `ibm-plex-sans` + `jetbrains-mono`），构建零网络拉取（解决 Google Fonts 离线超时）。
 
 - 包管理器已从 pnpm 迁到 bun（2026-08-07）：本地与 CI 均为 `bun install --frozen-lockfile` + `bun run build`；`bun.lock` 为唯一锁文件。
+- 本轮简历更新（2026-12-28）：仅更新 README 卡片（意向 / 指标）、本地全文简历 `.scratch/resume-update/resume-full.md`（不入库）、PDF（`resume.pdf`，gitignore）与平台文案；**站点数据层本轮未同步**，与 README 暂时不一致（站点仍为旧文案：Agent应用工程师 / 近5年 / 3院点），下次同步。全文简历内容基准暂为 resume-full.md；定位裁决：AI 全栈为主（求职意向），Agent 研究进简介 + 探索区；年限口径 5 年开发 / 4 年全栈（2021.10 终端起 / 2023.01 全栈起）；院点 4 个运营 + 多院点待部署 + 商业化合作意向。
 
 ## 技术栈校准决策（2026-08-10，DT-N1~N13）
 

@@ -4,7 +4,7 @@
 
 ### AI Native 全栈工程师 · 杭州
 
-从需求到上线独立交付 · 求职意向：AI 应用 / AI 全栈工程师
+从需求到上线独立交付 · 求职意向：AI 全栈工程师
 
 <a href="mailto:black524726@163.com"><img src="https://img.shields.io/badge/邮箱-black524726%40163.com-4A90D9?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://ii3lack.github.io/ii3lack"><img src="https://img.shields.io/badge/在线简历-ii3lack.github.io-4A90D9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
@@ -12,7 +12,7 @@
 
 ---
 
-**4 年全栈开发** · **主导交付 6 个项目** · **3 个院点稳定运行**
+**5 年开发经验** · **4 年全栈** · **4 个院点稳定运行**
 
 `AI Native 开发` `Agent 工作流` `MCP / Skills`<br>
 `React` `TypeScript` `Vue` `Flutter` `Electron`<br>
