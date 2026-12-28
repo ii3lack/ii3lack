@@ -5,7 +5,6 @@
  * 约束: 改内容先改 README，再同步此文件
  * ============================================================ */
 
-
 export const CAPABILITIES: { title: string; desc: string }[] = [
 	{
 		title: "医疗设备全链路集成",
@@ -13,7 +12,7 @@ export const CAPABILITIES: { title: string; desc: string }[] = [
 	},
 	{
 		title: "跨端全栈开发",
-		desc: "React（验光处方 / ERP 管理后台 / 票据编辑器）、Vue 3（筛查后台 / 叫号多端 / 艺术展后台）、Flutter（筛查设备端 / 社交 App）、Electron（桌面端 / 大屏）、Taro 小程序全栈；后端 Python FastAPI / PHP ThinkPHP / Node.js + MySQL / Redis 队列。",
+		desc: "React（验光处方 / ERP 管理后台 / 票据编辑器）、Vue（筛查后台 / 叫号多端 / 艺术展后台）、Flutter（筛查设备端 / 社交 App）、Electron（桌面端 / 大屏）、Taro 小程序全栈；后端 Python FastAPI / PHP ThinkPHP + MySQL / Redis 队列。",
 	},
 	{
 		title: "从 0 到上线的独立交付",
@@ -30,12 +29,14 @@ export const SKILLS: { group: string; items: string[] }[] = [
 		group: "前端与终端",
 		items: [
 			"React / TypeScript",
-			"Vue 3",
+			"Vue",
 			"Next.js",
 			"Electron",
 			"小程序",
 			"Flutter / Dart",
-			"Vue 生态：Element Plus / Pinia / Vite",
+			"React 生态：Redux Toolkit / Recoil / Arco Design / react-grid-layout / @antv/data-set",
+			"Vue 生态：Element Plus / Pinia / Vite / Taro",
+			"Flutter 生态：GetX / dio / shelf（硬件照片接收）/ flutter_dotenv",
 		],
 	},
 	{
@@ -43,11 +44,10 @@ export const SKILLS: { group: string; items: string[] }[] = [
 		items: [
 			"Python / FastAPI",
 			"PHP / ThinkPHP",
-			"Node.js",
 			"MySQL",
-			"aiohttp / aiomysql",
-			"gevent",
-			"DrissionPage（浏览器自动化）",
+			"Redis 队列",
+			"Python：aiohttp / aiomysql / pynput / pywin32 / DrissionPage（浏览器自动化）",
+			"PHP：GuzzleHttp / 阿里云 OSS / ThinkPHP Queue（Redis 驱动）",
 		],
 	},
 	{
@@ -56,8 +56,15 @@ export const SKILLS: { group: string; items: string[] }[] = [
 			"扫码枪 / 高拍仪 / 打印机",
 			"眼压计 / Nidek / 目乐",
 			"HIS 系统对接",
-			"WebSocket 设备直连",
-			"多协议（蓝牙 / WiFi / 串口）",
+			"USB / TCP-IP / WebSocket 设备直连",
+			"局域网硬件通信（Dart shelf 接收眼底相机照片）",
+		],
+	},
+	{
+		group: "工程化",
+		items: [
+			"pnpm workspace / monorepo（多子项目组织）",
+			"测试驱动：pytest（45 用例）/ vitest / 集成测试",
 		],
 	},
 	{
@@ -72,15 +79,14 @@ export const SKILLS: { group: string; items: string[] }[] = [
 	},
 	{
 		group: "AI 应用探索",
-		items: ["手写 ReAct Agent", "Langfuse Eval", "AI API 集成"],
+		items: ["手写 ReAct Agent（Python）", "Langfuse Eval", "AI API 集成"],
 	},
 	{
 		group: "AI 工作流",
 		items: [
 			"Claude Code / Pi / Hermes",
 			"Skills / MCP 工具链",
-			"多会话规划驱动开发（Grill → Spec → Ticket → TDD）",
-			"从模糊需求到结构化执行，覆盖开发全链路",
+			"多会话规划驱动开发：从模糊需求到结构化执行，覆盖开发全链路",
 		],
 	},
 ];
@@ -240,4 +246,3 @@ export const HOBBIES: { icon: string; label: string }[] = [
 	{ icon: "🖊️", label: "书法" },
 	{ icon: "📷", label: "摄影" },
 ];
-
